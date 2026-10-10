@@ -73,4 +73,4 @@ Algunos temas que estoy trabajando o he practicado:
 
 - Correo: josephme5712@gmail.com
 - LinkedIn: linkedin.com/in/joseph-mendez-manzanares
-- Portafolio: www.josepodev.com
+- Portafolio: www.josepo.dev
